@@ -1,0 +1,52 @@
+{
+  "name": "automatizeme-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.23.1",
+    "zustand": "^4.5.2",
+    "@tanstack/react-query": "^5.35.1",
+    "@supabase/supabase-js": "^2.43.0",
+    "framer-motion": "^11.1.7",
+    "lucide-react": "^0.383.0",
+    "react-hook-form": "^7.51.4",
+    "zod": "^3.23.8",
+    "@hookform/resolvers": "^3.3.4",
+    "react-hot-toast": "^2.4.1",
+    "react-helmet-async": "^2.0.4",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.3.0",
+    "react-intersection-observer": "^9.10.0",
+    "react-countup": "^6.5.3",
+    "date-fns": "^3.6.0",
+    "react-type-animation": "^3.2.0",
+    "@formkit/auto-animate": "^0.8.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.11",
+    "tailwindcss": "^3.4.3",
+    "postcss": "^8.4.38",
+    "autoprefixer": "^10.4.19",
+    "@tailwindcss/forms": "^0.5.7",
+    "@tailwindcss/typography": "^0.5.13",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "vitest": "^1.6.0",
+    "@testing-library/react": "^15.0.7"
+  }
+}
